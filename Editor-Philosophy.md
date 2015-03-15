@@ -23,3 +23,6 @@ Considering all of the above issues, the over-arching goals of Crowbar are:
 * **To cater to the entire mapping process, not just building worlds.** To make administration tasks, such as adding custom assets or packaging them within a finished map, quicker and simpler, the editor should provide functionality to automate these processes.
 
 * **To be modular and extensible.** While the functions within the Crowbar editor should cater to a wide variety of user operations, it should also be customisable and able to be tuned to a specific user's needs. This includes making support available for custom game asset types, compile tools, editor plugins and other utilities (eg. texture or model browsers), control over the stages of the map compilation pipeline, and scripting and macros for automation of common or bespoke tasks.
+
+# NEXT
+Continue from here.
