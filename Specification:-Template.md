@@ -13,6 +13,12 @@ This is the introduction area which gives a brief description of the content. It
 ### Further Notes
 * Notes should be listed here. References to attributes should be written **in bold.**
 
+# Method
+
+1. A numbered list specifying the implementation algorithm.
+
+2. Values from above should be referenced **in bold.**
+
 # Resources
 
 ## Matrices
