@@ -24,10 +24,10 @@ In the editor, the 'pane of glass' corresponds to the texture plane, a mathemati
 ### Centre of Texel to Texture Co-ordinate
 **Input**
 
-| Name       | Type    | Description                       |
-|------------|---------|-----------------------------------|
-| **width**  | Integer | Width of the texture, in pixels.  |
-| **height** | Integer | Height of the texture, in pixels. |
+| Name       | Type    | Description                         |
+|------------|---------|-------------------------------------|
+| **width**  | Integer | Width of the texture, _in pixels._  |
+| **height** | Integer | Height of the texture, _in pixels._ |
 
 **Pseudocode**
 
@@ -43,10 +43,10 @@ In the editor, the 'pane of glass' corresponds to the texture plane, a mathemati
 ### Upper Left Corner of Texel to Texture Co-ordinate
 **Input**
 
-| Name       | Type    | Description                       |
-|------------|---------|-----------------------------------|
-| **width**  | Integer | Width of the texture, in pixels.  |
-| **height** | Integer | Height of the texture, in pixels. |
+| Name       | Type    | Description                         |
+|------------|---------|-------------------------------------|
+| **width**  | Integer | Width of the texture, _in pixels._  |
+| **height** | Integer | Height of the texture, _in pixels._ |
 
 **Pseudocode**
 
