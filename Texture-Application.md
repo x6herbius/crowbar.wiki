@@ -38,6 +38,8 @@ In the editor, the 'pane of glass' corresponds to the texture plane, a mathemati
       0, 0, 0, 1
     );
 
+***
+
 ### Upper Left Corner of Texel to Texture Co-ordinate
 **Input**
 
