@@ -16,3 +16,41 @@ In the editor, the 'pane of glass' corresponds to the texture plane, a mathemati
 
 ###Further Notes
 * If the U axis or the V axis are null vectors or are not linearly independent, the 'invalid projection' texture should be displayed.
+
+# Resources
+
+## Matrices
+
+### Centre of Texel to Texture Co-ordinate
+**Input**
+
+| Name       | Type    | Description                       |
+|------------|---------|-----------------------------------|
+| **width**  | Integer | Width of the texture, in pixels.  |
+| **height** | Integer | Height of the texture, in pixels. |
+
+**Pseudocode**
+
+    Matrix4x4(
+      1/width, 0, 0, 1/(2 * width),
+      0, -1/height, 0, (1 - (1/(2 * height))),
+      0, 0, 1, 0,
+      0, 0, 0, 1
+    );
+
+### Upper Left Corner of Texel to Texture Co-ordinate
+**Input**
+
+| Name       | Type    | Description                       |
+|------------|---------|-----------------------------------|
+| **width**  | Integer | Width of the texture, in pixels.  |
+| **height** | Integer | Height of the texture, in pixels. |
+
+**Pseudocode**
+
+    QMatrix4x4(
+      1/width, 0, 0, 0,
+      0, -1/height, 0, 1,
+      0, 0, 1, 0,
+      0, 0, 0, 1
+    );
