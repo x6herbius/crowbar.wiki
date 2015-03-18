@@ -16,6 +16,19 @@ In the editor, the 'pane of glass' corresponds to the texture plane, a mathemati
 
 ###Further Notes
 * If the U axis or the V axis are null vectors or are not linearly independent, the 'invalid projection' texture should be displayed.
+* Translation is applied first, then scaling, then rotation.
+
+# Method
+
+1. The texture plane is defined in 3D space by the above attributes. The plane's U and V axes are set as the given **U** and **V**, and the origin set to **(0, 0, 0)**.
+
+2. The **translation** is applied to the origin. The X translation value should be negated, and the Y translation value left as-is, because of the inverted Y axis when comparing plane space to texture image space.
+
+3. The **scale** should be applied to the U and V axes and to the origin position. The U and V axes should be divided by their respective scales, while the origin should be componentwise-multiplied by the scale values.
+
+4. The U and V axes and the origin value should be rotated by the **rotation** value around the 3D cross product **UxV**.
+
+5. TODO: Rest of the process.
 
 # Resources
 
